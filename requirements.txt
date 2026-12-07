@@ -1,0 +1,5 @@
+opencv-python>=4.8
+Pillow>=10.0
+ultralytics>=8.2
+easyocr>=1.7
+mysql-connector-python>=9.0
